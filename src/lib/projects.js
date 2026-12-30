@@ -6,6 +6,18 @@ export const projectCategories = [
 export const projects = [
 
     {
+        title: "My Khaata",
+        thumbnail: "https://res.cloudinary.com/dcfjexbss/image/upload/v1798610006/Screenshot_2026-12-27_150032_nyltxv.png",
+        images: ["https://res.cloudinary.com/dcfjexbss/image/upload/v1798610006/Screenshot_2026-12-27_150032_nyltxv.png"],
+        category: "Full Stack",
+        tools: [
+            "Next.js", "React", "JavaScript", "Tailwind CSS", "MongoDB", "Clerk", "Rechart", "Sonner"
+        ],
+        description: "My Khaata is an online expense manager app that helps users track their income, expenses, and balance records along with the analytics of how they spend and on what they spend.",
+        visitLink: "https://my-khaata.vercel.app/",
+    },
+
+    {
         title: "Alpha Fitness",
         thumbnail: "https://res.cloudinary.com/dcfjexbss/image/upload/v1785302053/Screenshot_2026-07-29_104001_eyw8g8.png",
         images: [
